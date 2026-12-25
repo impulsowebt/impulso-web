@@ -86,6 +86,8 @@ html.lenis,html.lenis body{height:auto}
 .nav-links a{font-size:14px;font-weight:500;color:var(--gris);transition:color .2s ease;white-space:nowrap}
 .nav-links a:hover{color:var(--hueso)}
 @media(min-width:820px){.nav-pill{gap:20px;padding:7px 7px 7px 10px}.nav-links{display:flex}}
+/* Entre 820 y 1180 px solo caben los enlaces a las páginas, precios y dudas */
+@media(max-width:1179px){.nav-links .nav-extra{display:none}}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;z-index:1;padding:clamp(120px,16vw,168px) 20px 0}
@@ -108,8 +110,6 @@ html.lenis,html.lenis body{height:auto}
 .hero-win-t{margin-inline:auto;padding-right:44px;font-size:12px;color:var(--gris);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hero-shot{position:relative;aspect-ratio:16/10;background:rgba(11,16,48,.55)}
 .hero-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left}
-.hero-shot.is-missing img{display:none}
-.hero-shot.is-missing .ph{opacity:1}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:9px 18px 9px 14px;font-size:13px;font-weight:500;color:var(--hueso);text-align:left}
 .badge b{color:var(--ambar);font-weight:500}
 .dot{position:relative;flex:none;width:8px;height:8px;border-radius:50%;background:var(--ambar);box-shadow:0 0 12px 2px rgba(255,159,28,.75)}
@@ -163,9 +163,6 @@ html.lenis,html.lenis body{height:auto}
   transition:opacity .6s var(--ease),transform .9s var(--ease),filter .6s var(--ease)}
 .shot-wrap.is-active{opacity:1;transform:none;filter:none;pointer-events:auto}
 .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
-.ph{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:var(--gris);font-size:14px;opacity:0}
-.shot-wrap.is-missing .shot{display:none}
-.shot-wrap.is-missing .ph{opacity:1}
 .window-foot{display:flex;align-items:center;gap:12px;min-height:60px;padding:14px 20px;border-top:1px solid rgba(255,255,255,.08);
   color:var(--gris);font-size:14px;line-height:1.45}
 .window-foot::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--electrico);box-shadow:0 0 10px var(--electrico)}

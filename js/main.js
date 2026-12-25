@@ -16,7 +16,7 @@ const MENSAJES = {
   gestion: 'Hola Marc, me interesa Impulso Gestión llave en mano (495€ alta + 40€/mes).',
   pack: 'Hola Marc, me interesa el Pack Completo Web + Gestión (695€ alta + 60€/mes).',
   maresme: 'Hola Marc, tengo un negocio en Mataró / el Maresme y me interesa una web a medida.',
-  software: 'Hola Marc, me interesa un software de gestión a medida para mi empresa.'
+  software: 'Hola Marc, me interesa el programa de caja y stock para mi negocio.'
 };
 const CAPTIONS = [
   'Mira cuánto entra y cuánto sale cada día, por efectivo, tarjeta o transferencia, y cuánto hay de verdad en caja.',
